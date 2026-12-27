@@ -67,20 +67,13 @@
 
 <div align="center">
 
-<!-- Top Stats Row -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SriNithyaCodes&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&cache_seconds=1800" alt="GitHub Stats" />
-&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SriNithyaCodes&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0&cache_seconds=1800" alt="Top Languages" />
+![Sri Nithya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=SriNithyaCodes&show_icons=true&theme=tokyonight&hide_border=true)
 
-<br/><br/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SriNithyaCodes&layout=compact&theme=tokyonight&hide_border=true)
 
-<!-- Streak Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SriNithyaCodes&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=38BDF8&currStreakLabel=A78BFA" alt="GitHub Streak" />
+![GitHub Streak](https://streak-stats.demolab.com/?user=SriNithyaCodes&theme=tokyonight&hide_border=true)
 
-<br/><br/>
-
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SriNithyaCodes&theme=tokyo-night&bg_color=0D1117&color=A78BFA&line=38BDF8&point=7C3AED&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SriNithyaCodes&theme=tokyo-night&hide_border=true)
 
 </div>
 
