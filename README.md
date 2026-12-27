@@ -13,12 +13,11 @@
 <!-- Profile Views & Quick Links -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SriNithyaCodes&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
-  &nbsp;
+  <br/><br/>
   <a href="mailto:srinithyareddykasam@gmail.com">
-    <img src="https://img.shields.io/badge/Email-srinithyareddy.kasam-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <strong>📧 srinithyareddykasam@gmail.com</strong>
   </a>
 </p>
-
 </div>
 
 ---
